@@ -33,5 +33,4 @@
             <xsl:value-of select="title"/>
         </li>
     </xsl:template>
-
 </xsl:stylesheet>
